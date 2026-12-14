@@ -2,6 +2,7 @@
 ### what it is
 this mod allows you to "easily" import blender objects into minecraft and display with the 'Figurine' block.
 
+#### Works best on server as you can send the resourcepack from server side without having to make clients download resourcepack everytime you change a figurine
 
 ### how to use
 it's "very easy" to use this mod,
