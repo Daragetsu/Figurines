@@ -24,7 +24,7 @@ all you will have to do is:
 - -
 - reload resources or log out and log back in to the world
 - -
-- place a "Figurine" block and click to scroll through all available figurines which you have put in
+- place a "Figurine" block(craftable) and click to scroll through all available figurines which you have put in
 
 
 # CAVEATS:
