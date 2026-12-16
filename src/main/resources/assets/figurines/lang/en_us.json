@@ -1,13 +1,3 @@
 {
-  "itemGroup.figurines": "Example Mod Tab",
-  "block.figurines.example_block": "Example Block",
-  "item.figurines.example_item": "Example Item",
-
-  "figurines.configuration.title": "Figurines Configs",
-  "figurines.configuration.section.figurines.common.toml": "Figurines Configs",
-  "figurines.configuration.section.figurines.common.toml.title": "Figurines Configs",
-  "figurines.configuration.items": "Item List",
-  "figurines.configuration.logDirtBlock": "Log Dirt Block",
-  "figurines.configuration.magicNumberIntroduction": "Magic Number Text",
-  "figurines.configuration.magicNumber": "Magic Number"
+  "block.figurines.figurine_block": "Figurine Block"
 }
