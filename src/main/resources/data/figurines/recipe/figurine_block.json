@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "misc",
+  "key": {
+    "L": "minecraft:lantern",
+    "E": "minecraft:end_rod",
+    "N": "minecraft:nether_star"
+  },
+  "pattern": [
+    "LEL",
+    "ENE",
+    "LEL"
+  ],
+  "result": {
+    "id": "figurines:figurine_block"
+  }
+}
